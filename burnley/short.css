@@ -1,0 +1,13 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0b0b0c;color:#f4f1ec;font:17px/1.5 "Avenir Next","Segoe UI",system-ui,sans-serif}
+main{max-width:620px;margin:0 auto;padding:36px 22px 60px}
+.k{font:700 13px "Avenir Next Condensed","Arial Narrow",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#e5262b;margin:34px 0 10px}
+h1{font:800 clamp(40px,11vw,62px)/.96 "Avenir Next Condensed","Arial Narrow",Impact,sans-serif;text-transform:uppercase}
+h1 em{font-style:normal;color:#e5262b}p{color:#a7a29a;margin-top:12px}
+.row{display:grid;grid-template-columns:1fr auto auto;gap:18px;border-bottom:1px solid #2a2a2e;padding:10px 0;align-items:center}
+.row b{font:800 28px "Avenir Next Condensed","Arial Narrow",sans-serif;color:#e5262b;min-width:52px;text-align:right}.row b.top{color:#f4f1ec}
+.row.hd{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:#a7a29a}.row.hd span{min-width:52px;text-align:right}.row.hd span:first-child{text-align:left}
+.card{background:#151517;border:1px solid #2a2a2e;padding:20px 22px;margin-top:12px}.card h3{font:800 24px "Avenir Next Condensed","Arial Narrow",sans-serif;text-transform:uppercase}.card p{margin-top:6px}
+audio{width:100%;margin-top:14px}
+a.go{display:block;text-align:center;background:#e5262b;color:#fff;text-decoration:none;font:800 24px "Avenir Next Condensed","Arial Narrow",sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:18px;margin-top:30px}
+.small{font-size:14px;color:#77736c;margin-top:26px}
